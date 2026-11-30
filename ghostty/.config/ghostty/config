@@ -20,6 +20,9 @@ background = 292c3c
 
 # --- Font ---------------------------------------------------------------------
 font-family = JetBrainsMono Nerd Font Mono
+# Symbols JetBrains Mono lacks (arrows, dingbats, media keys) come from JuliaMono rather than
+# whatever font macOS offers; Ghostty drew some of Menlo's as the wrong shape.
+font-family = JuliaMono
 font-size = 13
 # Disable ligatures (was harfbuzz_features calt=0, clig=0, liga=0 in WezTerm).
 font-feature = -calt, -clig, -liga
