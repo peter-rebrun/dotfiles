@@ -39,6 +39,9 @@ vim.o.wrap = false
 vim.o.linebreak = true
 vim.opt.showbreak = '↪ '
 
+-- Scroll one line per wheel event (default 3), so trackpad scrolling follows the fingers.
+vim.o.mousescroll = 'ver:1,hor:6'
+
 -- Minimal number of screen lines to keep above and below the cursor (kickstart uses 10).
 vim.o.scrolloff = 15
 
