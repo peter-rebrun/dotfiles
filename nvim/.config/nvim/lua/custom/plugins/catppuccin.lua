@@ -2,6 +2,8 @@
 vim.pack.add { 'https://github.com/catppuccin/nvim' }
 
 require('catppuccin').setup {
+  -- Leave the background to the terminal, so tmux can dim Neovim in an inactive pane.
+  transparent_background = true,
   integrations = {
     cmp = true,
     gitsigns = true,
