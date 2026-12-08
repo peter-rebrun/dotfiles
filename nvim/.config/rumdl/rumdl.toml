@@ -15,7 +15,9 @@ line-length = 0
 # Don't reflow blockquotes: rumdl joins a callout's title line into its body
 blockquotes = false
 
-# Align table columns
+# Compact tables: aligned ones re-pad every row when one cell grows, bloating diffs.
+# The Obsidian vault's .rumdl.toml extends this file with aligned tables, as its
+# Advanced Tables plugin keeps them.
 [MD060]
 enabled = true
-style = "aligned"
+style = "compact"
